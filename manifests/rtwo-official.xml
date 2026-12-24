@@ -13,8 +13,7 @@
   <project path="device/motorola/sm8550-common" name="android_device_motorola_sm8550-common" remote="rtwo-gh" revision="seventeen-qpr2" />
 
   <!-- Hardware (replaces PixelOS-AOSP hardware/motorola with QPR2 libc++23 <atomic> fix) -->
-  <remove-project name="PixelOS-AOSP/android_hardware_motorola" />
-  <project path="hardware/motorola" name="android_hardware_motorola" remote="rtwo-gh" revision="seventeen-qpr2" />
+  <project path="hardware/motorola" name="android_hardware_motorola" remote="rtwo-gh" revision="lineage-24.0-qpr2" />
 
   <!-- Upstream clean GPLv2 LineageOS sm8550 kernel trees (ZERO root solutions) -->
   <project path="kernel/motorola/sm8550" name="android_kernel_motorola_sm8550" remote="los-gh" revision="lineage-24.0" />
