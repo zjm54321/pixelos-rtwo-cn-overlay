@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  100% Pure PixelOS 17 QPR2 (seventeen-qpr2) local manifest for Motorola Edge 40 Pro / Moto X40 (rtwo).
+  Zero root solutions, zero extra packages, SELinux Enforcing, PixelOS Recovery, upstream LineageOS kernel.
+-->
+<manifest>
+  <remote name="rtwo-gh" fetch="https://github.com/zjm54321" />
+  <remote name="los-gh" fetch="https://github.com/LineageOS" />
+  <remote name="muppets-gh" fetch="https://github.com/TheMuppets" />
+
+  <!-- Device trees (PixelOS seventeen-qpr2) -->
+  <project path="device/motorola/rtwo" name="android_device_motorola_rtwo" remote="rtwo-gh" revision="seventeen-qpr2" />
+  <project path="device/motorola/sm8550-common" name="android_device_motorola_sm8550-common" remote="rtwo-gh" revision="seventeen-qpr2" />
+
+  <!-- Hardware (replaces PixelOS-AOSP hardware/motorola with QPR2 libc++23 <atomic> fix) -->
+  <remove-project name="PixelOS-AOSP/android_hardware_motorola" />
+  <project path="hardware/motorola" name="android_hardware_motorola" remote="rtwo-gh" revision="seventeen-qpr2" />
+
+  <!-- Upstream clean GPLv2 LineageOS sm8550 kernel trees (ZERO root solutions) -->
+  <project path="kernel/motorola/sm8550" name="android_kernel_motorola_sm8550" remote="los-gh" revision="lineage-24.0" />
+  <project path="kernel/motorola/sm8550-modules" name="android_kernel_motorola_sm8550-modules" remote="los-gh" revision="lineage-24.0" />
+  <project path="kernel/motorola/sm8550-devicetrees" name="android_kernel_motorola_sm8550-devicetrees" remote="los-gh" revision="lineage-24.0" />
+
+  <!-- Vendor blobs (with QPR2 libwfdservice V6 & qcrilnr@2.0.policy execveat fix) -->
+  <project path="vendor/motorola/rtwo" name="proprietary_vendor_motorola_rtwo" remote="muppets-gh" revision="lineage-24.0" />
+  <project path="vendor/motorola/sm8550-common" name="proprietary_vendor_motorola_sm8550-common" remote="rtwo-gh" revision="seventeen-qpr2" />
+</manifest>
